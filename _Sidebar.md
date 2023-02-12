@@ -1,9 +1,10 @@
 [Inicio](Home)
 
 ***
-
 [Instrucciones de instalación](Instalaciones)
-[Finalmente](Conclusiones)
+
+[Información extra](Conclusiones)
+
 [Información de Contacto](Contact)
 
 
