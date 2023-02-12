@@ -1,3 +1,1 @@
-**Footer**
-
-![footer](https://i0.wp.com/www.creativesnapbacks.com/wp-content/uploads/2014/12/footer-background-01.jpg)
+![footer](https://soyrafaramos.b-cdn.net/wp-content/uploads/ejemplo-de-footer-tipo-blog.jpg)
