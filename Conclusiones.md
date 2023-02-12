@@ -1,5 +1,5 @@
 ## Refill text for testing purposes.
 
--[] Option 1
+-[ ] Option 1
 
 [Contacto](Contacto)
