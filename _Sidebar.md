@@ -2,10 +2,8 @@
 
 ***
 
-***
-> [Pasos para instalar](Instalaciones)
-
-
+[Instrucciones de instalación](Instalaciones)
 [Finalmente](Conclusiones)
+[Información de Contacto](Contact)
 
 
